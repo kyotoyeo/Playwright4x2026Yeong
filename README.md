@@ -4,10 +4,11 @@ Learning materials for JavaScript basics and software test planning. The reposit
 
 ## Repository contents
 
+- [`00_PE/Selenium/`](00_PE/Selenium/) — RICE-POT prompt engineering references and QA templates.
+- [`00_PE/Selenium/00_PromptEngineer/`](00_PE/Selenium/00_PromptEngineer/) — proposed [Playwright login test plan](00_PE/Selenium/00_PromptEngineer/Test%20Plan%20md) and [Salesforce sandbox login test plan](00_PE/Selenium/00_PromptEngineer/Salesforce_Login_Test_Plan.md), with supporting planning documents.
 - [`01_CHapter_JS_Basic/`](01_CHapter_JS_Basic/) — introductory JavaScript examples, including a greeting and basic arithmetic operations.
-- [`Test Plan md`](Test%20Plan%20md) — proposed Playwright login test plan. Requirements and execution prerequisites still need confirmation.
-- [`Selenium/`](Selenium/) — RICE-POT prompt engineering references, a generic QA template, and a problem statement.
-- [`Tsetplan.md/`](Tsetplan.md/) — Salesforce sandbox login test plan and supporting QA planning documents.
+- [`02_Chapter_JS_Keywords_Identifier/`](02_Chapter_JS_Keywords_Identifier/) — examples covering JavaScript keywords, identifiers, and comments.
+- [`03_Chapter_JS_literals/`](03_Chapter_JS_literals/) — examples covering JavaScript literals, including `null` and `undefined`.
 
 ## Run the JavaScript examples
 
@@ -16,6 +17,7 @@ Install [Node.js](https://nodejs.org/) if it is not already available, then run 
 ```sh
 node 01_CHapter_JS_Basic/01_Hello_world.js
 node 01_CHapter_JS_Basic/02_Match.js
+node 03_Chapter_JS_literals/12_Null_Undefined.js
 ```
 
 The examples use only `console.log`; no additional packages are required. `02_Match.js` prints the results of addition, multiplication, and subtraction.
