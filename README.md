@@ -8,7 +8,7 @@ Learning materials for JavaScript basics and software test planning. The reposit
 - [`00_PE/Selenium/00_PromptEngineer/`](00_PE/Selenium/00_PromptEngineer/) — proposed [Playwright login test plan](00_PE/Selenium/00_PromptEngineer/Test%20Plan%20md) and [Salesforce sandbox login test plan](00_PE/Selenium/00_PromptEngineer/Salesforce_Login_Test_Plan.md), with supporting planning documents.
 - [`01_CHapter_JS_Basic/`](01_CHapter_JS_Basic/) — introductory JavaScript examples, including a greeting and basic arithmetic operations.
 - [`02_Chapter_JS_Keywords_Identifier/`](02_Chapter_JS_Keywords_Identifier/) — examples covering JavaScript keywords, identifiers, and comments.
-- [`03_Chapter_JS_literals/`](03_Chapter_JS_literals/) — introductory examples covering literals, numbers, `null`, and `undefined`.
+- [`03_Chapter_JS_literals/`](03_Chapter_JS_literals/) — examples covering string, boolean, and numeric literals; number bases and separators; `BigInt`; `NaN` and infinity; `null` and `undefined`; and `typeof`.
 
 ## Run the JavaScript examples
 
@@ -17,7 +17,10 @@ Install [Node.js](https://nodejs.org/) if it is not already available, then run 
 ```sh
 node 01_CHapter_JS_Basic/01_Hello_world.js
 node 01_CHapter_JS_Basic/02_Match.js
+node 03_Chapter_JS_literals/11_Numberal.js
 node 03_Chapter_JS_literals/12_Null_Undefined.js
+node 03_Chapter_JS_literals/16_Numbers_PART2.js
+node 03_Chapter_JS_literals/17_Special.js
 ```
 
 These are standalone learning scripts and can be run one at a time. The examples use Node.js built-ins such as `console.log`; no additional packages are required.
