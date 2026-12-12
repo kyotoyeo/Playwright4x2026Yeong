@@ -8,20 +8,22 @@ Learning materials for JavaScript basics and software test planning. The reposit
 - [`00_PE/Selenium/00_PromptEngineer/`](00_PE/Selenium/00_PromptEngineer/) — proposed [Playwright login test plan](00_PE/Selenium/00_PromptEngineer/Test%20Plan%20md) and [Salesforce sandbox login test plan](00_PE/Selenium/00_PromptEngineer/Salesforce_Login_Test_Plan.md), with supporting planning documents.
 - [`01_CHapter_JS_Basic/`](01_CHapter_JS_Basic/) — introductory JavaScript examples, including a greeting and basic arithmetic operations.
 - [`02_Chapter_JS_Keywords_Identifier/`](02_Chapter_JS_Keywords_Identifier/) — examples covering JavaScript keywords, identifiers, and comments.
-- [`03_Chapter_JS_literals/`](03_Chapter_JS_literals/) — examples covering JavaScript literals, including `null` and `undefined`.
+- [`03_Chapter_JS_literals/`](03_Chapter_JS_literals/) — examples covering numeric values, special values, `null`, `undefined`, and `BigInt`.
+- [`04_Chapter_JJS_Operator/`](04_Chapter_JJS_Operator/) — examples and practice questions covering assignment, arithmetic, comparison, logical, and conditional operators.
 
 ## Run the JavaScript examples
 
-Install [Node.js](https://nodejs.org/) if it is not already available, then run either example from the repository root:
+Install [Node.js](https://nodejs.org/) if it is not already available, then run an individual example from the repository root:
 
 ```sh
 node 01_CHapter_JS_Basic/01_Hello_world.js
 node 01_CHapter_JS_Basic/02_Match.js
 node 03_Chapter_JS_literals/12_Null_Undefined.js
+node 04_Chapter_JJS_Operator/21_Arithematic_Op.js
 ```
 
-The examples use only `console.log`; no additional packages are required. `02_Match.js` prints the results of addition, multiplication, and subtraction.
+These are standalone learning scripts and can be run one at a time. The examples use Node.js built-ins such as `console.log`; no additional packages are required.
 
 ## Test automation status
 
-The test plans describe proposed coverage and prerequisites. They are planning documents, not evidence that tests have been executed. A `package.json`, Playwright/Selenium dependencies, and automated test suites have not been added yet.
+The test plans describe proposed coverage and prerequisites. They are planning documents, not evidence that tests have been executed. This repository does not currently have a `package.json`, Playwright/Selenium dependencies, or configured automated test suites.
