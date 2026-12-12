@@ -1,0 +1,15 @@
+1. install Visual Studio
+2. install node.js
+        remeber restart computer after install
+        technology help to run JAvaScript at client side and server side
+        node for python , not java
+3. terminal execute node js (verify if version is ready to install)
+        node --version
+		npm -- version
+		** wndows user, NVM will install NPM automatically when you use their command
+3. visual studio, search for code runner and install
+4. Visual studio,
+   a. terminal - check npm version
+   b. open js file , consolo.log {"Hello World!")
+   c. find run button
+   d. execure your program
