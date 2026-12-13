@@ -13,3 +13,9 @@
    b. open js file , consolo.log {"Hello World!")
    c. find run button
    d. execure your program
+5. try user input
+npm.cmd install prompt-sync
+note : PowerShell is blocking the npm.ps1 script. You can avoid changing the execution policy by running npm’s Windows command shim instead:
+Note : auto creation new file 1. package.jason file 2. package-lock.json
+6. check npm
+ npm.cmd --version

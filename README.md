@@ -5,7 +5,7 @@ Learning materials for JavaScript basics and software test planning.
 ## Repository contents
 
 - [`00_PE/Selenium/`](00_PE/Selenium/) — RICE-POT prompt engineering references, QA templates, and proposed login test plans.
-- [`setup/`](setup/) — notes for installing Node.js and running JavaScript examples.
+- [`setup/`](setup/) — setup notes for Node.js, npm, JavaScript examples, and Playwright.
 - [`01_CHapter_JS_Basic/`](01_CHapter_JS_Basic/) — introductory JavaScript examples.
 - [`02_Chapter_JS_Keywords_Identifier/`](02_Chapter_JS_Keywords_Identifier/) — examples covering keywords, identifiers, declarations, and comments.
 - [`03_Chapter_JS_literals/`](03_Chapter_JS_literals/) — examples covering literals, numbers, `null`, `undefined`, and `typeof`.
@@ -13,7 +13,7 @@ Learning materials for JavaScript basics and software test planning.
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/)
+- [Node.js](https://nodejs.org/) and npm
 
 ## Run the JavaScript examples
 
@@ -30,6 +30,10 @@ node 04_Chapter_JJS_Operator/22_Comparsion_Op.js
 ```
 
 These are standalone learning scripts and can be run one at a time. Most use Node.js built-ins and do not require additional packages.
+
+## Set up Playwright
+
+Follow the [Playwright installation guide](<setup/Playwright install.md>) to create a TypeScript test project, install a browser, and run tests.
 
 ## Test-planning materials
 
